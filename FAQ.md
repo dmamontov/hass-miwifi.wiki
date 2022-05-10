@@ -33,3 +33,9 @@
 **Q. Is a reboot required after changing the [PRO] settings?**
 
 **A.** Not required, but desirable.
+
+***
+
+**Q. How are device manufacturers added?**
+
+**A.** Device manufacturers are identified by part of the mac address. The list of parts is in the integration.
