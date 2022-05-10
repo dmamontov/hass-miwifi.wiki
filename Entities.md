@@ -1,3 +1,5 @@
+Below is a list of all entities that the integration creates:
+
 | Entity ID                                                   | Name                        | Enabled | Description                                                                                                                        |
 | ----------------------------------------------------------- | --------------------------- | :-----: | ---------------------------------------------------------------------------------------------------------------------------------- |
 | binary_sensor.miwifi_00_00_00_00_00_00_state                 | State                       | +       | Status of the integration connection to the device                                                                                 |
