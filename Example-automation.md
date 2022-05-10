@@ -28,7 +28,7 @@ data:
   uri: xqsystem/set_mac_filter
   body:
     mac: 00:00:00:00:00:00 # MAC address of the device we are blocking
-    wan: 0
+    wan: 0 # 0 - block, 1 - unblock
 ```
 
 After completing the steps, you will receive an alert containing the response to your API request.
