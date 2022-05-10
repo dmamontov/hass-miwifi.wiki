@@ -1,6 +1,6 @@
 **MiWiFi for Home Assistant**
 
-Component for tracking devices and managing routers based on MiWiFi from Home Assistant.
+The component allows you to monitor devices and manage routers based on [MiWiFi](http://miwifi.com/) from [Home Assistant](https://www.home-assistant.io/).
 
 ## More info
 - [Install](wiki/Install)
