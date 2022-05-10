@@ -19,6 +19,8 @@ Allows you to make an arbitrary request to the router API.
 
 The list of supported API methods can be found in the [disassembled firmware repository](/dmamontov/miwifi-luci-api).
 
+After execution, the event [Luci response will be called](wiki/Events#luci-response), in which the API response will be passed.
+
 Example of turning off the LED:
 ```yaml
 service: miwifi.request
