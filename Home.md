@@ -2,7 +2,7 @@
 
 Component for tracking devices and managing routers based on MiWiFi from Home Assistant.
 
-## Table of Contents
+## More info
 - [Install](wiki/Install)
 - [Config](wiki/Config)
   - [Advanced config](wiki/Config#advanced-config)
