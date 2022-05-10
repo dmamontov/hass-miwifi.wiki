@@ -23,8 +23,9 @@ Adding automation:
 To block the device, you will need to call the service:
 ```yaml
 service: miwifi.request
+target:
+  device_id: ... # Device ID (It is the router)
 data:
-  ip_address: 192.168.31.1 # The IP address of the router.
   uri: xqsystem/set_mac_filter
   body:
     mac: 00:00:00:00:00:00 # MAC address of the device we are blocking
