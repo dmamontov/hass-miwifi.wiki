@@ -11,5 +11,6 @@ Component for tracking devices and managing routers based on MiWiFi from Home As
 - [Services](wiki/Services)
 - [Events](wiki/Events)
 - [Performance table](wiki/Performance-table)
+- [Example automation](wiki/Example-automation)
 - [Diagnostics](wiki/Diagnostics)
 - [FAQ](wiki/FAQ)
