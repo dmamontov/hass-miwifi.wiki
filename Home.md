@@ -7,3 +7,4 @@ Component for tracking devices and managing routers based on MiWiFi from Home As
 - [Config](wiki/Config)
 - [Conflicts](wiki/Conflicts)
 - [Diagnostics](wiki/Diagnostics)
+- [FAQ](wiki/FAQ)
