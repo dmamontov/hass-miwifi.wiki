@@ -9,8 +9,8 @@ After calling the service, you will receive a notification with a password if it
 Example:
 ```yaml
 service: miwifi.calc_passwd
-data:
-  ip_address: 192.168.31.1 # The IP address of the router.
+target:
+  device_id: ... # Device ID (It is the router)
 ```
 
 ### Send request
@@ -24,8 +24,9 @@ After execution, the event [Luci response](wiki/Events#luci-response) will be ca
 Example of turning off the LED:
 ```yaml
 service: miwifi.request
+target:
+  device_id: ... # Device ID (It is the router)
 data:
-  ip_address: 192.168.31.1 # The IP address of the router.
   uri: misystem/led # API method.
   body: # Request Body
     on: 0
