@@ -40,6 +40,7 @@ Many more Xiaomi and Redmi routers supported by MiWiFi
 
 | Image                    | Router                                 | Code   | Required           | Additional                     | Action               |
 | ------------------------ | -------------------------------------- |:------:|:------------------:|:------------------------------:|:--------------------:|
+| ![](/dmamontov/hass-miwifi/blob/main/images/RB04.png)     | **Redmi Gaming Router AX5400**         | RB04   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA70.png)     | **Xiaomi Router AX9000**               | RA70   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA72.png)     | **Xiaomi Router AX6000**               | RA72   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RB06.png)     | **Redmi Router AX6000**                | RB06   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
