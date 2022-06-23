@@ -40,15 +40,16 @@ Many more Xiaomi and Redmi routers supported by MiWiFi
 
 | Image                    | Router                                 | Code   | Required           | Additional                     | Action               |
 | ------------------------ | -------------------------------------- |:------:|:------------------:|:------------------------------:|:--------------------:|
-| ![](/dmamontov/hass-miwifi/blob/main/images/RB04.png)     | **Redmi Gaming Router AX5400**         | RB04   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA70.png)     | **Xiaomi Router AX9000**               | RA70   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA72.png)     | **Xiaomi Router AX6000**               | RA72   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RB06.png)     | **Redmi Router AX6000**                | RB06   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
+| ![](/dmamontov/hass-miwifi/blob/main/images/RB04.png)     | **Redmi Gaming Router AX5400**         | RB04   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢⚪🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA82.png)     | **Xiaomi Mesh System AX3000**          | RA82   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA80.png)     | **Xiaomi Router AX3000**               | RA80   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RB03.png)     | **Redmi Router AX6S**                  | RB03   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RB01.png)     | **Xiaomi Router AX3200**               | RB01   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA81.png)     | **Redmi Router AX3000**                | RA81   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
+| ![](/dmamontov/hass-miwifi/blob/main/images/CR6606.png)   | **Xiaomi China Unicom WiFi 6 Router**  | CR6606 | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA71.png)     | **Redmi Router AX1800**                | RA71   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA69.png)     | **Redmi Router AX6**                   | RA69   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
 | ![](/dmamontov/hass-miwifi/blob/main/images/RA67.png)     | **Redmi Router AX5**                   | RA67   | <sub>🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢🟢</sub> | <sub>🟢🟢🟢🟢🟢</sub> |
