@@ -25,5 +25,6 @@ The component allows you to monitor devices and manage routers based on [MiWiFi]
 - [Performance table](wiki/Performance-table)
 - [Example automation](wiki/Example-automation)
   - [Device blocking](wiki/Example-automation#device-blocking)
+  - [Lighting automation](wiki/Example-automation#lighting-automation)
 - [Diagnostics](wiki/Diagnostics)
 - [FAQ](wiki/FAQ)
