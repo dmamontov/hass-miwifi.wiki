@@ -33,3 +33,20 @@ data:
 ```
 
 After completing the steps, you will receive an alert containing the response to your API request.
+
+
+### Lighting automation
+
+Adding automation:
+```yaml
+- alias: Turning off the light in the hall
+  mode: single
+  trigger:
+    - platform: state
+      entity_id: device_tracker.miwifi_00_00_00_00_00_00
+      to: "not_home" # "home" - "Connected", "not_home" - "Disconnected"
+  action:
+    - service: light.turn_off
+      target:
+        entity_id: light.light_in_the_hall
+```
