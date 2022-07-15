@@ -2,7 +2,9 @@
 
 The component allows you to monitor devices and manage routers based on [MiWiFi](http://miwifi.com/) from [Home Assistant](https://www.home-assistant.io/).
 
-❗ Supports routers with original or original patched MiWifi firmware
+❗ Supports routers with original or original patched MiWifi firmware.
+
+❗ On the modified firmware, not all functionality may work.
 
 ## More info
 - [Install](wiki/Install)
